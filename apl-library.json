@@ -1,0 +1,20 @@
+{
+  "name": "pyasn",
+  "package": "pyasn",
+  "version": "1.0.0",
+  "title": "مكتبة pyasn — مكتبة pyasn للغة APL للغة APL",
+  "description": "مكتبة pyasn للغة APL. كلمات عربية للغة APL تلف حزمة pyasn.",
+  "entry": "pyasn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyasn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyasn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyasn"
+}
