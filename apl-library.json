@@ -3,7 +3,7 @@
  "package": "pyasn",
  "version": "1.0.0",
  "title": "مكتبة pyasn للغة APL",
- "description": "مكتبة pyasn للغة APL. كلمات عربية للغة APL تلف حزمة pyasn.",
+ "description": "تحويل عناوين IP إلى أرقام أنظمة مستقلة بأسماء عربية: البادئات وأسماؤها.",
  "entry": "pyasn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
